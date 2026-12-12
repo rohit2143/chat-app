@@ -1,4 +1,4 @@
-package com.substring.chat.chat_app_backend.entities;
+package com.substring.chat.entities;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;

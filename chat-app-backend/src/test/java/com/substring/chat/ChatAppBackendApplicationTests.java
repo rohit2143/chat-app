@@ -1,4 +1,4 @@
-package com.substring.chat.chat_app_backend;
+package com.substring.chat;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

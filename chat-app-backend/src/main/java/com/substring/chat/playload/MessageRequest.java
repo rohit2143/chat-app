@@ -1,4 +1,4 @@
-package com.substring.chat.chat_app_backend.payload;
+package com.substring.chat.playload;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;

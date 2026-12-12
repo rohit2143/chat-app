@@ -1,10 +1,10 @@
-package com.substring.chat.chat_app_backend.controller;
+package com.substring.chat.controllers;
 
-import com.substring.chat.chat_app_backend.entities.Room;
-import com.substring.chat.chat_app_backend.payload.MessageRequest;
-import com.substring.chat.chat_app_backend.entities.Message;
-import com.substring.chat.chat_app_backend.payload.MessageRequest;
-import com.substring.chat.chat_app_backend.repostories.RoomRepository;
+import com.substring.chat.config.AppConstants;
+import com.substring.chat.entities.Message;
+import com.substring.chat.entities.Room;
+import com.substring.chat.playload.MessageRequest;
+import com.substring.chat.repositories.RoomRepository;
 import org.springframework.messaging.handler.annotation.DestinationVariable;
 import org.springframework.messaging.handler.annotation.MessageMapping;
 import org.springframework.messaging.handler.annotation.SendTo;
@@ -15,7 +15,7 @@ import org.springframework.web.bind.annotation.RequestBody;
 import java.time.LocalDateTime;
 
 @Controller
-@CrossOrigin("http://localhost:5173")
+@CrossOrigin(AppConstants.FRONT_END_BASE_URL)
 public class ChatController {
 
 

@@ -1,25 +1,23 @@
-package com.substring.chat.chat_app_backend.controller;
+package com.substring.chat.controllers;
 
-
-import com.substring.chat.chat_app_backend.entities.Message;
-import com.substring.chat.chat_app_backend.entities.Room;
-import com.substring.chat.chat_app_backend.repostories.RoomRepository;
-import org.apache.coyote.Response;
-import org.springframework.http.HttpStatus;
-import org.springframework.http.ResponseEntity;
-import org.springframework.web.bind.annotation.*;
+import com.substring.chat.config.AppConstants;
+import com.substring.chat.entities.Message;
+import com.substring.chat.entities.Room;
+import com.substring.chat.repositories.RoomRepository;
 import lombok.Getter;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Repository;
+import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
+import java.util.Map;
 
 @RestController
 @RequestMapping("/api/v1/rooms")
-@CrossOrigin("http://localhost:5173")
+@CrossOrigin(AppConstants.FRONT_END_BASE_URL)
 public class RoomController {
 
     private RoomRepository roomRepository;
